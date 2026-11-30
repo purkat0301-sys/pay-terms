@@ -1,0 +1,7 @@
+5 invoice(s): 5 ok, 0 error(s)
+invoice_date	terms	due_date	discount_date	status
+2026-01-15	Net 30	2026-02-14		ok
+2026-03-01	2/10 Net 30	2026-03-31	2026-03-11	ok
+2026-01-15	EOM	2026-01-31		ok
+2026-01-20	10th prox	2026-02-10		ok
+2026-05-01	Due on receipt	2026-05-01		ok
