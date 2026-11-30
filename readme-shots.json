@@ -1,0 +1,27 @@
+{
+  "shots": [
+    {
+      "output": "docs/csv.svg",
+      "command": [
+        "pay-terms",
+        "csv",
+        "examples/invoices.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "pay-terms csv examples/invoices.csv"
+    },
+    {
+      "output": "docs/date.svg",
+      "command": [
+        "pay-terms",
+        "date",
+        "2026-03-01",
+        "2/10 Net 30"
+      ],
+      "expect_exit": 0,
+      "cols": 90,
+      "title": "pay-terms date 2026-03-01 '2/10 Net 30'"
+    }
+  ]
+}
